@@ -25,7 +25,7 @@ plugins {
 ```
 
 4. In the same build.gradle file, scroll down to under `tasks.withType(scalaCompile){}`
-5. Copy and paste this under `tasks.withType(scalaCompile)` [not the line of code, the entire section]
+5. Copy and paste this under `tasks.withType(scalaCompile){}` [not the line of code, the entire section]
 
 ```java
 mainClassName = 'RunBeam'
