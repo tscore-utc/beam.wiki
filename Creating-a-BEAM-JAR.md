@@ -28,7 +28,7 @@ plugins {
 5. Copy and paste this under `tasks.withType(scalaCompile){}` [not the line of code, the entire section]
 
 ```java
-mainClassName = 'RunBeam'
+mainClassName = 'beam.sim.RunBeam'
 
 shadowJar{
 
@@ -43,6 +43,8 @@ shadowJar{
     }
 }
 ```
+
+Also check to see if there is another line in the build.gradle that sets the `mainClassName` (I believe it is a couple hundred lines earlier, but I could be wrong). This line can be deleted/commented/whatever so Shadow doesn't get confused (I'm not actually sure what happens if you have two different `mainClassName`s, but no need to try fate).
 
 6. Compile the jar using this command while in your BEAM project directory:
 
